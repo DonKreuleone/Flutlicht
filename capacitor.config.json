@@ -1,0 +1,6 @@
+{
+  "appId": "de.flutlicht.manager",
+  "appName": "Flutlicht",
+  "webDir": "dist/web",
+  "bundledWebRuntime": false
+}

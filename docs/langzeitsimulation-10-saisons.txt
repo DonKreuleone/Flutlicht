@@ -1,0 +1,415 @@
+Welt erstellt in 509 ms: 134 Vereine, 3440 Spieler, 50 Termine
+
+=== Saison 2026 (51 Schritte, 9203 ms) ===
+Ligaspiele 2438, Tore/Spiel 2.68, Heimsiege 48.2 %, Remis 24.6 %, Auswärtssiege 27.2 %
+Erste Liga         Meister Germania Weidenhof       68 P | Letzter 15 P
+Zweite Liga        Meister TSV Quellental           74 P | Letzter 27 P
+Dritte Liga        Meister Alemannia Feldkirchen    60 P | Letzter 41 P
+Premier Division   Meister Dunmere Town             79 P | Letzter 25 P
+Liga Primera       Meister Deportivo Castelar       89 P | Letzter 26 P
+Lega Prima         Meister AS Pianoro               80 P | Letzter 29 P
+Division Une       Meister SC Valbonne-sur-Mer      73 P | Letzter 19 P
+Tabelle 1. Liga GER (Top 5 und Ende):
+   1. Germania Weidenhof          68 P 58:27  Rep 90  Konto 74,69 Mio. €  Kader 25
+   2. 1. FC Schwanstein           67 P 62:28  Rep 88  Konto 177,09 Mio. €  Kader 23
+   3. VfL Birkenwerder            63 P 60:40  Rep 85  Konto 116,78 Mio. €  Kader 25
+   4. TSV Talheim                 60 P 41:21  Rep 81  Konto 145,96 Mio. €  Kader 22
+   5. Sportfreunde Zollbrück      57 P 64:37  Rep 86  Konto 214,75 Mio. €  Kader 22
+  16. Borussia Hohenstein         28 P 29:54  Rep 64  Konto 39,36 Mio. €  Kader 25
+  17. Union Tannenberg            26 P 18:47  Rep 67  Konto 8,55 Mio. €  Kader 28
+  18. Viktoria Möwenkoog          15 P 23:77  Rep 60  Konto 10,12 Mio. €  Kader 27
+Spieler im Verein 3364, Durchschnittsalter 25.1, Durchschnittsstärke 64.1, vereinslos 76
+Kontostände min 663 Tsd. €, Median 39,87 Mio. €, max 214,75 Mio. €
+Kadergrößen min 22, max 29
+Mensch: Germania Weidenhof, Konto 74,69 Mio. €, Vertrauen 92
+  > Germania Weidenhof beendet die Saison in der Erste Liga auf Platz 1.
+  > Saisonziel „Meisterschaft“ (Platz 2) erreicht.
+  > Kontostand 74,69 Mio. €, Vertrauen des Vorstands 92 von 100.
+  > Meister der Erste Liga ist Germania Weidenhof.
+  > Meister der Zweite Liga ist TSV Quellental.
+  > Meister der Dritte Liga ist Alemannia Feldkirchen.
+  > Meister der Premier Division ist Dunmere Town.
+  > Meister der Liga Primera ist Deportivo Castelar.
+  > Meister der Lega Prima ist AS Pianoro.
+  > Meister der Division Une ist SC Valbonne-sur-Mer.
+  > Landespokal Deutschland gewonnen von 1. FC Schwanstein.
+  > Landespokal England gewonnen von Fenwick Town.
+  > Landespokal Spanien gewonnen von Real Altamar.
+  > Landespokal Italien gewonnen von Atletico Borgoleone.
+  > Landespokal Frankreich gewonnen von AS Malbrun.
+  > Kontinentalpokal gewonnen von Eastcombe Town.
+  > Relegation 1. Liga und 2. Liga gewonnen von Borussia Hohenstein.
+  > Relegation 2. Liga und 3. Liga gewonnen von Fortuna Neuweiler.
+
+=== Saison 2027 (51 Schritte, 9983 ms) ===
+Ligaspiele 2438, Tore/Spiel 2.63, Heimsiege 48.6 %, Remis 24.4 %, Auswärtssiege 27.0 %
+Erste Liga         Meister Germania Weidenhof       76 P | Letzter 10 P
+Zweite Liga        Meister Union Tannenberg         64 P | Letzter 10 P
+Dritte Liga        Meister Eintracht Lerchenau      81 P | Letzter 22 P
+Premier Division   Meister Brightwater City         74 P | Letzter 18 P
+Liga Primera       Meister Deportivo Castelar       85 P | Letzter 20 P
+Lega Prima         Meister AS Pianoro               72 P | Letzter 20 P
+Division Une       Meister SC Valbonne-sur-Mer      69 P | Letzter 24 P
+Tabelle 1. Liga GER (Top 5 und Ende):
+   1. Germania Weidenhof          76 P 73:29  Rep 90  Konto 83,19 Mio. €  Kader 27
+   2. Arminia Buchenfeld          67 P 52:24  Rep 79  Konto 152,45 Mio. €  Kader 26
+   3. 1. FC Schwanstein           65 P 57:32  Rep 88  Konto 358,93 Mio. €  Kader 24
+   4. TSV Talheim                 62 P 48:23  Rep 81  Konto 228,53 Mio. €  Kader 22
+   5. Sportfreunde Zollbrück      59 P 49:41  Rep 86  Konto 412,93 Mio. €  Kader 22
+  16. TSV Wiesental               30 P 33:50  Rep 71  Konto 112,43 Mio. €  Kader 24
+  17. SpVgg Kaltenbach            28 P 30:65  Rep 59  Konto 26,55 Mio. €  Kader 25
+  18. TSV Quellental              10 P 19:72  Rep 61  Konto 29,36 Mio. €  Kader 23
+Spieler im Verein 3302, Durchschnittsalter 25.4, Durchschnittsstärke 64.8, vereinslos 50
+Kontostände min 1,31 Mio. €, Median 61,22 Mio. €, max 412,93 Mio. €
+Kadergrößen min 22, max 30
+Mensch: Germania Weidenhof, Konto 83,19 Mio. €, Vertrauen 100
+  > Germania Weidenhof beendet die Saison in der Erste Liga auf Platz 1.
+  > Saisonziel „Meisterschaft“ (Platz 2) erreicht.
+  > Titelgewinn im Landespokal Deutschland!
+  > Kontostand 83,19 Mio. €, Vertrauen des Vorstands 100 von 100.
+  > Meister der Erste Liga ist Germania Weidenhof.
+  > Meister der Zweite Liga ist Union Tannenberg.
+  > Meister der Dritte Liga ist Eintracht Lerchenau.
+  > Meister der Premier Division ist Brightwater City.
+  > Meister der Liga Primera ist Deportivo Castelar.
+  > Meister der Lega Prima ist AS Pianoro.
+  > Meister der Division Une ist SC Valbonne-sur-Mer.
+  > Landespokal Deutschland gewonnen von Germania Weidenhof.
+  > Landespokal England gewonnen von Millbrook Athletic.
+  > Landespokal Spanien gewonnen von Atlético Puerto Lindo.
+  > Landespokal Italien gewonnen von Atletico Borgoleone.
+  > Landespokal Frankreich gewonnen von Stade Bois-Doré.
+  > Kontinentalpokal gewonnen von 1. FC Schwanstein.
+  > Relegation 1. Liga und 2. Liga gewonnen von TSV Wiesental.
+  > Relegation 2. Liga und 3. Liga gewonnen von SpVgg Fichtelberg.
+
+=== Saison 2028 (51 Schritte, 8642 ms) ===
+Ligaspiele 2438, Tore/Spiel 2.61, Heimsiege 48.2 %, Remis 24.6 %, Auswärtssiege 27.2 %
+Erste Liga         Meister Sportfreunde Zollbrück   84 P | Letzter 23 P
+Zweite Liga        Meister Fortuna Mühlhausen am See 61 P | Letzter 25 P
+Dritte Liga        Meister Sportfreunde Ostergau    85 P | Letzter 19 P
+Premier Division   Meister Fenwick Town             73 P | Letzter 28 P
+Liga Primera       Meister Deportivo Castelar       95 P | Letzter 29 P
+Lega Prima         Meister Atletico Borgoleone      77 P | Letzter 28 P
+Division Une       Meister AS Malbrun               65 P | Letzter 25 P
+Tabelle 1. Liga GER (Top 5 und Ende):
+   1. Sportfreunde Zollbrück      84 P 77:23  Rep 86  Konto 531,68 Mio. €  Kader 22
+   2. 1. FC Schwanstein           76 P 70:24  Rep 88  Konto 550,07 Mio. €  Kader 22
+   3. Germania Weidenhof          62 P 62:39  Rep 90  Konto −97,61 Mio. €  Kader 29
+   4. VfL Elbhafen                60 P 53:41  Rep 74  Konto 103,9 Mio. €  Kader 25
+   5. VfL Birkenwerder            58 P 65:34  Rep 85  Konto 329,05 Mio. €  Kader 22
+  16. TSV Wiesental               27 P 27:62  Rep 71  Konto 76,77 Mio. €  Kader 25
+  17. Eintracht Rabenstein        24 P 24:59  Rep 64  Konto 48,02 Mio. €  Kader 25
+  18. Borussia Hohenstein         23 P 19:47  Rep 64  Konto 63,38 Mio. €  Kader 26
+Spieler im Verein 3214, Durchschnittsalter 25.6, Durchschnittsstärke 65.3, vereinslos 69
+Kontostände min −97,61 Mio. €, Median 91,53 Mio. €, max 550,07 Mio. €
+Kadergrößen min 22, max 29
+Mensch: Germania Weidenhof, Konto −97,61 Mio. €, Vertrauen 44
+  > Germania Weidenhof beendet die Saison in der Erste Liga auf Platz 3.
+  > Saisonziel „Meisterschaft“ (Platz 2) verfehlt.
+  > Titelgewinn im Landespokal Deutschland!
+  > Kontostand −97,61 Mio. €, Vertrauen des Vorstands 44 von 100.
+  > Meister der Erste Liga ist Sportfreunde Zollbrück.
+  > Meister der Zweite Liga ist Fortuna Mühlhausen am See.
+  > Meister der Dritte Liga ist Sportfreunde Ostergau.
+  > Meister der Premier Division ist Fenwick Town.
+  > Meister der Liga Primera ist Deportivo Castelar.
+  > Meister der Lega Prima ist Atletico Borgoleone.
+  > Meister der Division Une ist AS Malbrun.
+  > Landespokal Deutschland gewonnen von Germania Weidenhof.
+  > Landespokal England gewonnen von Fenwick Town.
+  > Landespokal Spanien gewonnen von SD Peñaverde.
+  > Landespokal Italien gewonnen von Atletico Vallefiore.
+  > Landespokal Frankreich gewonnen von AS Rochefleur.
+  > Kontinentalpokal gewonnen von 1. FC Schwanstein.
+  > Relegation 1. Liga und 2. Liga gewonnen von TSV Wiesental.
+  > Relegation 2. Liga und 3. Liga gewonnen von Borussia Lauterbrunn.
+
+=== Saison 2029 (51 Schritte, 9396 ms) ===
+Ligaspiele 2438, Tore/Spiel 2.63, Heimsiege 48.9 %, Remis 24.2 %, Auswärtssiege 26.9 %
+Erste Liga         Meister 1. FC Schwanstein        66 P | Letzter 11 P
+Zweite Liga        Meister Viktoria Möwenkoog       60 P | Letzter 30 P
+Dritte Liga        Meister Union Ellerbrook         86 P | Letzter 23 P
+Premier Division   Meister Millbrook Athletic       80 P | Letzter 30 P
+Liga Primera       Meister Deportivo Castelar       74 P | Letzter 32 P
+Lega Prima         Meister Atletico Borgoleone      79 P | Letzter 33 P
+Division Une       Meister RC Mareuil               65 P | Letzter 26 P
+Tabelle 1. Liga GER (Top 5 und Ende):
+   1. 1. FC Schwanstein           66 P 61:29  Rep 88  Konto 590,33 Mio. €  Kader 22
+   2. VfL Birkenwerder            65 P 54:31  Rep 85  Konto 388,9 Mio. €  Kader 25
+   3. Germania Weidenhof          63 P 92:38  Rep 82  Konto −441,53 Mio. €  Kader 30
+   4. TSV Talheim                 63 P 42:27  Rep 81  Konto 360,55 Mio. €  Kader 22
+   5. Arminia Glockendorf         60 P 45:28  Rep 72  Konto 173,25 Mio. €  Kader 23
+  16. Union Tannenberg            30 P 42:83  Rep 67  Konto 68,25 Mio. €  Kader 23
+  17. Fortuna Mühlhausen am See   29 P 36:59  Rep 56  Konto 12,84 Mio. €  Kader 24
+  18. SV Hafenstadt               11 P 24:99  Rep 52  Konto 29,76 Mio. €  Kader 24
+Spieler im Verein 3119, Durchschnittsalter 25.4, Durchschnittsstärke 65.6, vereinslos 53
+Kontostände min −441,53 Mio. €, Median 125,0 Mio. €, max 631,04 Mio. €
+Kadergrößen min 22, max 30
+Mensch: Borussia Hohenstein, Konto 65,69 Mio. €, Vertrauen 80
+  > Borussia Hohenstein beendet die Saison in der Zweite Liga auf Platz 3.
+  > Saisonziel „Aufstieg“ (Platz 3) erreicht.
+  > Kontostand 65,69 Mio. €, Vertrauen des Vorstands 80 von 100.
+  > Meister der Erste Liga ist 1. FC Schwanstein.
+  > Meister der Zweite Liga ist Viktoria Möwenkoog.
+  > Meister der Dritte Liga ist Union Ellerbrook.
+  > Meister der Premier Division ist Millbrook Athletic.
+  > Meister der Liga Primera ist Deportivo Castelar.
+  > Meister der Lega Prima ist Atletico Borgoleone.
+  > Meister der Division Une ist RC Mareuil.
+  > Landespokal Deutschland gewonnen von 1. FC Schwanstein.
+  > Landespokal England gewonnen von Dunmere Town.
+  > Landespokal Spanien gewonnen von SD Valdemora.
+  > Landespokal Italien gewonnen von Unione Valtorre.
+  > Landespokal Frankreich gewonnen von SC Valbonne-sur-Mer.
+  > Kontinentalpokal gewonnen von Northcliffe County.
+  > Relegation 1. Liga und 2. Liga gewonnen von Union Tannenberg.
+  > Relegation 2. Liga und 3. Liga gewonnen von Arminia Seeburg.
+
+=== Saison 2030 (51 Schritte, 9384 ms) ===
+Ligaspiele 2438, Tore/Spiel 2.56, Heimsiege 47.9 %, Remis 23.7 %, Auswärtssiege 28.4 %
+Erste Liga         Meister Arminia Buchenfeld       74 P | Letzter 34 P
+Zweite Liga        Meister Eintracht Rabenstein     68 P | Letzter 22 P
+Dritte Liga        Meister Union Wolfsgrund         85 P | Letzter 34 P
+Premier Division   Meister Northcliffe County       87 P | Letzter 31 P
+Liga Primera       Meister Atlético Puerto Lindo    86 P | Letzter 25 P
+Lega Prima         Meister US Montebello Alto       78 P | Letzter 21 P
+Division Une       Meister Olympique Clairmont      70 P | Letzter 25 P
+Tabelle 1. Liga GER (Top 5 und Ende):
+   1. Arminia Buchenfeld          74 P 59:22  Rep 79  Konto 336,96 Mio. €  Kader 22
+   2. 1. FC Schwanstein           69 P 42:21  Rep 88  Konto 630,62 Mio. €  Kader 23
+   3. TSV Talheim                 58 P 59:38  Rep 81  Konto 384,1 Mio. €  Kader 23
+   4. TSV Eichenried              57 P 47:34  Rep 78  Konto 272,86 Mio. €  Kader 22
+   5. Sportfreunde Zollbrück      50 P 35:26  Rep 86  Konto 641,45 Mio. €  Kader 24
+  16. Fortuna Kesselbrunn         35 P 32:35  Rep 76  Konto 278,96 Mio. €  Kader 23
+  17. Union Tannenberg            35 P 33:55  Rep 67  Konto 62,0 Mio. €  Kader 24
+  18. Viktoria Möwenkoog          34 P 34:62  Rep 60  Konto 18,16 Mio. €  Kader 23
+Spieler im Verein 3085, Durchschnittsalter 25.3, Durchschnittsstärke 65.5, vereinslos 51
+Kontostände min 2,41 Mio. €, Median 138,22 Mio. €, max 670,5 Mio. €
+Kadergrößen min 22, max 26
+Mensch: Borussia Hohenstein, Konto 25,59 Mio. €, Vertrauen 55
+  > Borussia Hohenstein beendet die Saison in der Zweite Liga auf Platz 12.
+  > Saisonziel „Aufstieg“ (Platz 3) verfehlt.
+  > Kontostand 25,59 Mio. €, Vertrauen des Vorstands 3 von 100.
+  > Meister der Erste Liga ist Arminia Buchenfeld.
+  > Meister der Zweite Liga ist Eintracht Rabenstein.
+  > Meister der Dritte Liga ist Union Wolfsgrund.
+  > Meister der Premier Division ist Northcliffe County.
+  > Meister der Liga Primera ist Atlético Puerto Lindo.
+  > Meister der Lega Prima ist US Montebello Alto.
+  > Meister der Division Une ist Olympique Clairmont.
+  > Landespokal Deutschland gewonnen von Sportfreunde Zollbrück.
+  > Landespokal England gewonnen von Southwold Park Albion.
+  > Landespokal Spanien gewonnen von Racing Robledal.
+  > Landespokal Italien gewonnen von AS Pianoro.
+  > Landespokal Frankreich gewonnen von AS Pierrelune.
+  > Kontinentalpokal gewonnen von Racing Robledal.
+  > Relegation 1. Liga und 2. Liga gewonnen von Union Ellerbrook.
+  > Relegation 2. Liga und 3. Liga gewonnen von Arminia Seeburg.
+
+=== Saison 2031 (51 Schritte, 9648 ms) ===
+Ligaspiele 2438, Tore/Spiel 2.61, Heimsiege 47.6 %, Remis 24.0 %, Auswärtssiege 28.4 %
+Erste Liga         Meister 1. FC Schwanstein        68 P | Letzter 13 P
+Zweite Liga        Meister Fortuna Kesselbrunn      80 P | Letzter 17 P
+Dritte Liga        Meister Sportfreunde Rheinbrück  84 P | Letzter 29 P
+Premier Division   Meister Southwold Park Albion    68 P | Letzter 30 P
+Liga Primera       Meister Deportivo Castelar       84 P | Letzter 24 P
+Lega Prima         Meister US Montebello Alto       85 P | Letzter 31 P
+Division Une       Meister Olympique Clairmont      81 P | Letzter 26 P
+Tabelle 1. Liga GER (Top 5 und Ende):
+   1. 1. FC Schwanstein           68 P 59:15  Rep 88  Konto 693,4 Mio. €  Kader 23
+   2. TSV Talheim                 65 P 50:26  Rep 81  Konto 406,19 Mio. €  Kader 24
+   3. VfL Birkenwerder            61 P 54:23  Rep 85  Konto 508,19 Mio. €  Kader 22
+   4. VfL Elbhafen                57 P 46:34  Rep 74  Konto 169,61 Mio. €  Kader 22
+   5. Sportfreunde Zollbrück      55 P 48:31  Rep 86  Konto 688,49 Mio. €  Kader 24
+  16. Blau-Weiß Hammerau          30 P 25:56  Rep 69  Konto 178,46 Mio. €  Kader 23
+  17. Eintracht Rabenstein        27 P 30:58  Rep 64  Konto 37,58 Mio. €  Kader 23
+  18. Union Ellerbrook            13 P 18:77  Rep 50  Konto 9,85 Mio. €  Kader 25
+Spieler im Verein 3076, Durchschnittsalter 25.1, Durchschnittsstärke 65.2, vereinslos 48
+Kontostände min −98,48 Mio. €, Median 156,4 Mio. €, max 782,58 Mio. €
+Kadergrößen min 22, max 27
+Mensch: Eintracht Hirschgrund, Konto 89,52 Mio. €, Vertrauen 86
+  > Eintracht Hirschgrund beendet die Saison in der Erste Liga auf Platz 12.
+  > Saisonziel „Gesichertes Mittelfeld“ (Platz 13) erreicht.
+  > Kontostand 89,52 Mio. €, Vertrauen des Vorstands 86 von 100.
+  > Meister der Erste Liga ist 1. FC Schwanstein.
+  > Meister der Zweite Liga ist Fortuna Kesselbrunn.
+  > Meister der Dritte Liga ist Sportfreunde Rheinbrück.
+  > Meister der Premier Division ist Southwold Park Albion.
+  > Meister der Liga Primera ist Deportivo Castelar.
+  > Meister der Lega Prima ist US Montebello Alto.
+  > Meister der Division Une ist Olympique Clairmont.
+  > Landespokal Deutschland gewonnen von TSV Eichenried.
+  > Landespokal England gewonnen von Eastcombe Town.
+  > Landespokal Spanien gewonnen von Deportivo Castelar.
+  > Landespokal Italien gewonnen von US Montebello Alto.
+  > Landespokal Frankreich gewonnen von RC Mareuil.
+  > Kontinentalpokal gewonnen von Fenwick Town.
+  > Relegation 1. Liga und 2. Liga gewonnen von Blau-Weiß Hammerau.
+  > Relegation 2. Liga und 3. Liga gewonnen von Arminia Seeburg.
+
+=== Saison 2032 (51 Schritte, 8958 ms) ===
+Ligaspiele 2438, Tore/Spiel 2.64, Heimsiege 49.3 %, Remis 22.9 %, Auswärtssiege 27.8 %
+Erste Liga         Meister Sportfreunde Zollbrück   77 P | Letzter 14 P
+Zweite Liga        Meister TSV Quellental           71 P | Letzter 14 P
+Dritte Liga        Meister Union Wolfsgrund         79 P | Letzter 36 P
+Premier Division   Meister Northcliffe County       82 P | Letzter 27 P
+Liga Primera       Meister Racing Robledal          82 P | Letzter 21 P
+Lega Prima         Meister Atletico Borgoleone      78 P | Letzter 35 P
+Division Une       Meister SC Valbonne-sur-Mer      91 P | Letzter 26 P
+Tabelle 1. Liga GER (Top 5 und Ende):
+   1. Sportfreunde Zollbrück      77 P 71:23  Rep 86  Konto 840,91 Mio. €  Kader 23
+   2. TSV Wiesental               70 P 59:29  Rep 71  Konto 178,31 Mio. €  Kader 23
+   3. TSV Talheim                 70 P 40:16  Rep 81  Konto 455,5 Mio. €  Kader 23
+   4. Germania Moorhausen         60 P 49:30  Rep 83  Konto 398,89 Mio. €  Kader 24
+   5. Arminia Glockendorf         55 P 34:21  Rep 72  Konto 189,18 Mio. €  Kader 25
+  16. Blau-Weiß Hammerau          22 P 17:60  Rep 69  Konto 128,94 Mio. €  Kader 24
+  17. SC Nordhagen                17 P 11:45  Rep 62  Konto 100,58 Mio. €  Kader 22
+  18. SpVgg Lichtenau             14 P 19:84  Rep 57  Konto 26,65 Mio. €  Kader 23
+Spieler im Verein 3105, Durchschnittsalter 25.3, Durchschnittsstärke 65.1, vereinslos 46
+Kontostände min 2,51 Mio. €, Median 149,74 Mio. €, max 881,9 Mio. €
+Kadergrößen min 22, max 26
+Mensch: Eintracht Hirschgrund, Konto 61,07 Mio. €, Vertrauen 68
+  > Eintracht Hirschgrund beendet die Saison in der Erste Liga auf Platz 14.
+  > Saisonziel „Klassenerhalt“ (Platz 15) erreicht.
+  > Kontostand 61,07 Mio. €, Vertrauen des Vorstands 68 von 100.
+  > Meister der Erste Liga ist Sportfreunde Zollbrück.
+  > Meister der Zweite Liga ist TSV Quellental.
+  > Meister der Dritte Liga ist Union Wolfsgrund.
+  > Meister der Premier Division ist Northcliffe County.
+  > Meister der Liga Primera ist Racing Robledal.
+  > Meister der Lega Prima ist Atletico Borgoleone.
+  > Meister der Division Une ist SC Valbonne-sur-Mer.
+  > Landespokal Deutschland gewonnen von Sportfreunde Zollbrück.
+  > Landespokal England gewonnen von Tidewell City.
+  > Landespokal Spanien gewonnen von CF Montealegre.
+  > Landespokal Italien gewonnen von US Montebello Alto.
+  > Landespokal Frankreich gewonnen von AC Saint-Aubert.
+  > Kontinentalpokal gewonnen von Racing Robledal.
+  > Relegation 1. Liga und 2. Liga gewonnen von Blau-Weiß Hammerau.
+  > Relegation 2. Liga und 3. Liga gewonnen von Alemannia Steinfurth.
+
+=== Saison 2033 (51 Schritte, 9369 ms) ===
+Ligaspiele 2438, Tore/Spiel 2.80, Heimsiege 49.8 %, Remis 21.4 %, Auswärtssiege 28.8 %
+Erste Liga         Meister Sportfreunde Zollbrück   72 P | Letzter 19 P
+Zweite Liga        Meister SpVgg Lichtenau          80 P | Letzter 26 P
+Dritte Liga        Meister Germania Sonnefeld       88 P | Letzter 34 P
+Premier Division   Meister Brightwater City         86 P | Letzter 26 P
+Liga Primera       Meister Racing Robledal          90 P | Letzter 26 P
+Lega Prima         Meister US Montebello Alto       82 P | Letzter 25 P
+Division Une       Meister SC Valbonne-sur-Mer      82 P | Letzter 21 P
+Tabelle 1. Liga GER (Top 5 und Ende):
+   1. Sportfreunde Zollbrück      72 P 51:22  Rep 86  Konto 962,95 Mio. €  Kader 23
+   2. TSV Talheim                 70 P 57:23  Rep 81  Konto 465,62 Mio. €  Kader 25
+   3. 1. FC Schwanstein           67 P 64:35  Rep 88  Konto 799,2 Mio. €  Kader 22
+   4. VfL Birkenwerder            62 P 47:28  Rep 85  Konto 563,65 Mio. €  Kader 23
+   5. Arminia Buchenfeld          56 P 51:33  Rep 79  Konto 442,98 Mio. €  Kader 24
+  16. Blau-Weiß Hammerau          31 P 31:61  Rep 69  Konto 196,22 Mio. €  Kader 23
+  17. Eintracht Rabenstein        20 P 28:74  Rep 64  Konto 57,74 Mio. €  Kader 24
+  18. TSV Quellental              19 P 20:59  Rep 61  Konto 29,75 Mio. €  Kader 24
+Spieler im Verein 3091, Durchschnittsalter 25.2, Durchschnittsstärke 65.2, vereinslos 47
+Kontostände min −98,58 Mio. €, Median 183,43 Mio. €, max 1.012,04 Mio. €
+Kadergrößen min 22, max 27
+Mensch: TSV Quellental, Konto 29,75 Mio. €, Vertrauen 38
+  > TSV Quellental beendet die Saison in der Erste Liga auf Platz 18.
+  > Saisonziel „Klassenerhalt“ (Platz 15) verfehlt.
+  > Kontostand 29,75 Mio. €, Vertrauen des Vorstands 38 von 100.
+  > Meister der Erste Liga ist Sportfreunde Zollbrück.
+  > Meister der Zweite Liga ist SpVgg Lichtenau.
+  > Meister der Dritte Liga ist Germania Sonnefeld.
+  > Meister der Premier Division ist Brightwater City.
+  > Meister der Liga Primera ist Racing Robledal.
+  > Meister der Lega Prima ist US Montebello Alto.
+  > Meister der Division Une ist SC Valbonne-sur-Mer.
+  > Landespokal Deutschland gewonnen von TSV Talheim.
+  > Landespokal England gewonnen von Tidewell City.
+  > Landespokal Spanien gewonnen von Racing Robledal.
+  > Landespokal Italien gewonnen von Unione Portovento.
+  > Landespokal Frankreich gewonnen von AS Malbrun.
+  > Kontinentalpokal gewonnen von Real Altamar.
+  > Relegation 1. Liga und 2. Liga gewonnen von Blau-Weiß Hammerau.
+  > Relegation 2. Liga und 3. Liga gewonnen von Blau-Weiß Silberstadt.
+
+=== Saison 2034 (51 Schritte, 8543 ms) ===
+Ligaspiele 2438, Tore/Spiel 2.76, Heimsiege 49.8 %, Remis 21.5 %, Auswärtssiege 28.8 %
+Erste Liga         Meister 1. FC Schwanstein        78 P | Letzter 16 P
+Zweite Liga        Meister Borussia Hohenstein      69 P | Letzter 25 P
+Dritte Liga        Meister Alemannia Steinfurth     88 P | Letzter 25 P
+Premier Division   Meister Brightwater City         82 P | Letzter 26 P
+Liga Primera       Meister Racing Robledal          87 P | Letzter 13 P
+Lega Prima         Meister Atletico Borgoleone      78 P | Letzter 22 P
+Division Une       Meister SC Valbonne-sur-Mer      80 P | Letzter 18 P
+Tabelle 1. Liga GER (Top 5 und Ende):
+   1. 1. FC Schwanstein           78 P 68:19  Rep 88  Konto 894,33 Mio. €  Kader 22
+   2. TSV Eichenried              76 P 72:29  Rep 78  Konto 440,48 Mio. €  Kader 23
+   3. VfL Birkenwerder            64 P 66:31  Rep 85  Konto 640,57 Mio. €  Kader 23
+   4. TSV Wiesental               63 P 69:42  Rep 71  Konto 283,37 Mio. €  Kader 23
+   5. Sportfreunde Zollbrück      63 P 42:24  Rep 86  Konto 1.075,26 Mio. €  Kader 22
+  16. SpVgg Lichtenau             20 P 29:73  Rep 57  Konto 60,99 Mio. €  Kader 23
+  17. SC Nordhagen                17 P 24:81  Rep 62  Konto 98,08 Mio. €  Kader 22
+  18. Eintracht Hirschgrund       16 P 20:58  Rep 57  Konto −190,79 Mio. €  Kader 22
+Spieler im Verein 3094, Durchschnittsalter 25.0, Durchschnittsstärke 65.5, vereinslos 49
+Kontostände min −190,79 Mio. €, Median 186,81 Mio. €, max 1.137,02 Mio. €
+Kadergrößen min 22, max 27
+Mensch: TSV Quellental, Konto 28,33 Mio. €, Vertrauen 55
+  > TSV Quellental beendet die Saison in der Zweite Liga auf Platz 6.
+  > Saisonziel „Aufstieg“ (Platz 3) verfehlt.
+  > Kontostand 28,33 Mio. €, Vertrauen des Vorstands 15 von 100.
+  > Meister der Erste Liga ist 1. FC Schwanstein.
+  > Meister der Zweite Liga ist Borussia Hohenstein.
+  > Meister der Dritte Liga ist Alemannia Steinfurth.
+  > Meister der Premier Division ist Brightwater City.
+  > Meister der Liga Primera ist Racing Robledal.
+  > Meister der Lega Prima ist Atletico Borgoleone.
+  > Meister der Division Une ist SC Valbonne-sur-Mer.
+  > Landespokal Deutschland gewonnen von Arminia Glockendorf.
+  > Landespokal England gewonnen von Westhaven United.
+  > Landespokal Spanien gewonnen von Atlético Puerto Lindo.
+  > Landespokal Italien gewonnen von Unione Valtorre.
+  > Landespokal Frankreich gewonnen von AS Pierrelune.
+  > Kontinentalpokal gewonnen von Sportfreunde Zollbrück.
+  > Relegation 1. Liga und 2. Liga gewonnen von SpVgg Lichtenau.
+  > Relegation 2. Liga und 3. Liga gewonnen von FC Marienthal.
+
+=== Saison 2035 (51 Schritte, 8798 ms) ===
+Ligaspiele 2438, Tore/Spiel 2.76, Heimsiege 48.2 %, Remis 24.0 %, Auswärtssiege 27.9 %
+Erste Liga         Meister Sportfreunde Zollbrück   71 P | Letzter 20 P
+Zweite Liga        Meister SC Nordhagen             66 P | Letzter 33 P
+Dritte Liga        Meister Sportfreunde Ostergau    78 P | Letzter 26 P
+Premier Division   Meister Westhaven United         80 P | Letzter 20 P
+Liga Primera       Meister Deportivo Castelar       87 P | Letzter 24 P
+Lega Prima         Meister Atletico Borgoleone      73 P | Letzter 28 P
+Division Une       Meister SC Valbonne-sur-Mer      77 P | Letzter 22 P
+Tabelle 1. Liga GER (Top 5 und Ende):
+   1. Sportfreunde Zollbrück      71 P 65:28  Rep 86  Konto 1.311,33 Mio. €  Kader 23
+   2. VfL Birkenwerder            70 P 66:32  Rep 85  Konto 712,43 Mio. €  Kader 23
+   3. 1. FC Schwanstein           69 P 53:24  Rep 88  Konto 1.018,95 Mio. €  Kader 22
+   4. Arminia Glockendorf         58 P 37:23  Rep 72  Konto 252,06 Mio. €  Kader 22
+   5. TSV Eichenried              57 P 42:31  Rep 78  Konto 534,24 Mio. €  Kader 23
+  16. FC Sandhagen                25 P 30:60  Rep 62  Konto 146,72 Mio. €  Kader 24
+  17. Union Tannenberg            23 P 25:51  Rep 67  Konto 121,3 Mio. €  Kader 23
+  18. SpVgg Lichtenau             20 P 28:71  Rep 57  Konto 65,96 Mio. €  Kader 22
+Spieler im Verein 3094, Durchschnittsalter 25.0, Durchschnittsstärke 65.7, vereinslos 47
+Kontostände min 3,01 Mio. €, Median 180,53 Mio. €, max 1.311,33 Mio. €
+Kadergrößen min 22, max 27
+Mensch: SpVgg Kohlstedt, Konto 26,1 Mio. €, Vertrauen 55
+  > SpVgg Kohlstedt beendet die Saison in der Zweite Liga auf Platz 17.
+  > Saisonziel „Obere Tabellenhälfte“ (Platz 9) verfehlt.
+  > Kontostand 26,1 Mio. €, Vertrauen des Vorstands 0 von 100.
+  > Meister der Erste Liga ist Sportfreunde Zollbrück.
+  > Meister der Zweite Liga ist SC Nordhagen.
+  > Meister der Dritte Liga ist Sportfreunde Ostergau.
+  > Meister der Premier Division ist Westhaven United.
+  > Meister der Liga Primera ist Deportivo Castelar.
+  > Meister der Lega Prima ist Atletico Borgoleone.
+  > Meister der Division Une ist SC Valbonne-sur-Mer.
+  > Landespokal Deutschland gewonnen von 1. FC Schwanstein.
+  > Landespokal England gewonnen von Northcliffe County.
+  > Landespokal Spanien gewonnen von Real Altamar.
+  > Landespokal Italien gewonnen von Atletico Vallefiore.
+  > Landespokal Frankreich gewonnen von Olympique Clairmont.
+  > Kontinentalpokal gewonnen von Brightwater City.
+  > Relegation 1. Liga und 2. Liga gewonnen von Sportfreunde Brückendorf.
+  > Relegation 2. Liga und 3. Liga gewonnen von Viktoria Möwenkoog.
+
+Gesamtzeit 111752 ms, Spielstandgröße 2.43 MB

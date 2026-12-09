@@ -1,0 +1,17 @@
+{
+  "name": "Flutlicht Fußballmanager",
+  "short_name": "Flutlicht",
+  "description": "Fußballmanager für Smartphone und Rechner, offline spielbar, online mit Freunden.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0c1a12",
+  "theme_color": "#154629",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
